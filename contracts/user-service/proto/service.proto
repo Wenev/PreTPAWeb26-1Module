@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package user;
+
+option go_package = "github.com/Wenev/PreTPAWeb26-1Module/contracts/user-service/proto";
+import "message.proto";
+import "google/protobuf/empty.proto";
+
+service UserServer {
+    rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
+    rpc UpdateUser (UpdateUserRequest) returns (UpdateUserResponse);
+    rpc DeleteUser (DeleteUserRequest) returns (DeleteUserResponse);
+    rpc FindByID (FindByIDRequest) returns (FindByIDResponse);
+    rpc FindAll (google.protobuf.Empty) returns (FindAllResponse);
+}
